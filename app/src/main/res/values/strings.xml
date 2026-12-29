@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">АвтоЖурнал</string>
+    <string name="nav_dashboard">Гараж</string>
+    <string name="nav_journal">Журнал</string>
+    <string name="nav_fuel">Паливо</string>
+    <string name="nav_stats">Звіти</string>
+    <string name="nav_notes">Нотатки</string>
+    <string name="notification_channel_name">Нагадування ТО</string>
+    <string name="notification_channel_desc">Сповіщення про заміну оливи, CVT, фільтрів, гальм та страховки</string>
+    <string name="trip_notification_channel_name">Поїздка</string>
+</resources>

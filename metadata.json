@@ -1,0 +1,6 @@
+{
+  "name": "АвтоЖурнал",
+  "description": "Офлайн журнал обслуговування авто, заміна оливи ДВЗ та CVT, витрати на пальне, GPS-трекер поїздок, статистика, нагадування, нотатки та PDF/CSV звіти.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
